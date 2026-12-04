@@ -33,16 +33,34 @@ void product_range() {
     (void)acc;
 }
 
+void arithmetic_sum() {
+    int first = 3, diff = 4, count = 9;
+    int last = first + diff * (count - 1);
+    int total = (first + last) * count / 2;
+    (void)total;
+}
+
+void balanced_sum() {
+    int left = 1 + 2 + 3;
+    int right = 4 + 2;
+    bool balanced = (left == right);
+    (void)balanced;
+}
+
 extern "C" int quiet_willow();
-extern "C" void cedar_haven();
-extern "C" void clever_bridge();
+extern "C" void golden_canyon();
+extern "C" void ivory_haven();
+extern "C" void quiet_orbit();
 
 int main() {
     mod_cycle();
     fibonacci_step();
     digit_product();
     product_range();
-    cedar_haven();
-    clever_bridge();
+    arithmetic_sum();
+    balanced_sum();
+    golden_canyon();
+    ivory_haven();
+    quiet_orbit();
     return quiet_willow();
 }
